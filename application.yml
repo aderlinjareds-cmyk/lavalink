@@ -1,0 +1,25 @@
+server:
+  port: ${SERVER_PORT}
+
+lavalink:
+  server:
+    password: ${LAVALINK_PASSWORD}
+    sources:
+      youtube: false
+      soundcloud: true
+      bandcamp: true
+      http: true
+      local: false
+
+plugins:
+  youtube:
+    clients:
+      - WEB
+      - WEB_EMBEDDED_PLAYER
+      - ANDROID_VR
+
+logging:
+  level:
+    root: INFO
+
+
